@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "吃土小資族",
+    "intro": "月底只剩銅板的菜鳥上班族",
+    "budget": 55,
+    "wants": ["招牌鍋貼"],
+    "hates": null,
+    "days": [4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "還好有便宜鍋貼，撐到發薪日！",
+      "hated_on_menu": "今天的菜單不合胃口，算了。",
+      "not_on_menu": "沒有招牌鍋貼？只好回去啃吐司。",
+      "sold_out": "賣完了？我的晚餐泡湯了。",
+      "too_expensive": "這價格，月底的我吃不起。"
+    }
+  },
+  {
+    "name": "喝湯省錢姐",
+    "intro": "月底只敢喝碗湯的會計",
+    "budget": 35,
+    "wants": ["酸辣湯"],
+    "hates": "玉米鍋貼",
+    "days": [3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "一碗熱湯，今天也省下來了。",
+      "hated_on_menu": "有玉米鍋貼？貴的我看了心痛。",
+      "not_on_menu": "沒有酸辣湯？那我喝白開水。",
+      "sold_out": "湯賣完了？今天真不順。",
+      "too_expensive": "湯也這麼貴？月底喝不起。"
+    }
+  },
+  {
+    "name": "豆漿續命哥",
+    "intro": "靠一杯豆漿撐到下班的業務",
+    "budget": 30,
+    "wants": ["豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 5,
+    "lines": {
+      "bought": "有豆漿喝，下午拜訪客戶有力氣。",
+      "hated_on_menu": "今天的菜單不太適合我。",
+      "not_on_menu": "沒有豆漿？我的續命水沒了。",
+      "sold_out": "豆漿賣完了？早知道早點來。",
+      "too_expensive": "豆漿漲價了？我只帶三十塊。"
+    }
+  }
+]
